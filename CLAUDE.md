@@ -7,7 +7,7 @@
 
 ## งานนี้คืออะไร
 
-หน้าเดียว `index.html` (ไม่มีขั้นตอน build) แสดงไอคอนของ 14 ระบบบน `rtaf602.github.io` แบ่ง 4 หมวด มีแบนเนอร์ ค้นหา แถบหมวด (ด้านล่างบนมือถือ) แถว "ใช้ล่าสุด" (localStorage `rtaf602-app:recent`) เวลาไทยและเวลา Zulu และปุ่มโหมดผู้พัฒนา
+หน้าเดียว `index.html` (ไม่มีขั้นตอน build) แสดงไอคอนของ 15 ระบบบน `rtaf602.github.io` แบ่ง 4 หมวด มีแบนเนอร์ ค้นหา แถบหมวด (ด้านล่างบนมือถือ) แถว "ใช้ล่าสุด" (localStorage `rtaf602-app:recent`) เวลาไทยและเวลา Zulu และปุ่มโหมดผู้พัฒนา
 
 - **การเข้าสู่ระบบ**: ใช้ระบบกลางใน repo `eadmin` แบบเดียวกับ 3mcalendar โหลด `/eadmin/assets/config.js` และ `/eadmin/assets/app.js`
   ไม่มีการ Login ในเบราว์เซอร์ → `App.toLogin()` (ไป `/eadmin/index.html?next=/app/`) มีการ Login → แสดงหน้า เรียก `App.watch()` และถาม `web.mine` หนึ่งครั้ง (ระบบกลางรุ่นเก่า: ถาม `me` แทน)
